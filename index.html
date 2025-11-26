@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sare Nur Avci — Architect</title>
+    <meta name="description" content="Portfolio of architect Sare Nur Avci — residential and public architecture, concept design, interiors." />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">Sare Nur Avci</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+        <nav class="site-nav" id="siteNav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1505691723518-36a0f8b3c3c6?auto=format&fit=crop&w=1600&q=80')">
+        <div class="container hero-inner">
+          <h1 class="hero-title">Sare Nur Avci</h1>
+          <p class="hero-sub">Architect — Thoughtful spaces, crafted details</p>
+          <a class="cta" href="#projects">Explore Work</a>
+        </div>
+      </section>
+
+      <section id="about" class="about container">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>About</h2>
+            <p>
+              Sare Nur Avci is an architect focused on creating elegant, sustainable spaces that balance material honesty with human comfort. Her work spans residential, cultural and interior projects, emphasizing craft, daylight, and contextual design.
+            </p>
+            <p>
+              She leads conceptual design through construction documentation and collaborates closely with clients and consultants to bring clear, thoughtful solutions to complex briefs.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat"><strong>10+</strong><span>Years Experience</span></div>
+            <div class="stat"><strong>30+</strong><span>Projects</span></div>
+            <div class="stat"><strong>Selected</strong><span>Publications & Exhibitions</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1523293838736-6d9f1d0b7d0f?auto=format&fit=crop&w=1200&q=80" alt="Residential project">
+            <div class="project-info">
+              <h3>Residence in Stone</h3>
+              <p>Reimagining a hillside home with local materials and generous cross-ventilation.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1506917983698-8f7d6b7c0a1d?auto=format&fit=crop&w=1200&q=80" alt="Cultural center">
+            <div class="project-info">
+              <h3>Cultural Commons</h3>
+              <p>Adaptive reuse and new insertions creating flexible public spaces.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=1200&q=80" alt="Interior">
+            <div class="project-info">
+              <h3>Studio Interior</h3>
+              <p>Light-focused interiors with a restrained material palette.</p>
+            </div>
+          </article>
+        </div>
+        <p class="more-work">Want to see more? <a href="#contact">Get in touch</a> for the full portfolio PDF.</p>
+      </section>
+
+      <section id="contact" class="contact container">
+        <h2>Contact</h2>
+        <p>For project inquiries, collaborations or to request a portfolio, email <a href="mailto:hello@sarenavci.example">hello@sarenavci.example</a>.</p>
+        <p class="small">Or follow on <a href="#">Instagram</a> · <a href="#">LinkedIn</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Sare Nur Avci — All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // small script: nav toggle + set year
+      document.getElementById('navToggle').addEventListener('click', function(){
+        document.getElementById('siteNav').classList.toggle('open');
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
